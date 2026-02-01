@@ -1,0 +1,77 @@
+body{
+    background-color: pink;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: xx-large;
+    text-align: center;
+    margin-top: 100px;
+}
+p{
+    font-size: small;
+}
+
+.container{
+    width: 100%;
+
+}
+
+.message{
+    position: absolute;
+    text-align: center;
+    margin-top: 350px;
+    margin-left: 600px;
+}
+
+.photos{
+    position: relative;
+}
+
+.photos img:nth-child(1){
+    position:absolute;
+    top: 10px;
+    left: 100px;
+    width: 250px;
+    border: 5px solid white;
+    padding: 5px;
+
+}
+
+.photos img:nth-child(2){
+    position:absolute;
+    top: 300px;
+    left: 100px;
+    width: 250px;
+    border: 5px solid white;
+    padding: 5px;
+}
+
+.photos img:nth-child(3){
+    position:absolute;
+    top: 10px;
+    left: 1200px;
+    width: 250px;
+    border: 5px solid white;
+    padding: 5px;
+}
+
+.photos img:nth-child(4){
+    position:absolute;
+    top: 300px;
+    left: 1200px;
+    width: 250px;
+    border: 5px solid white;
+    padding: 5px;
+}
+
+.photos img:nth-child(5){
+    position:absolute;
+    top: 10px;
+    left: 450px;
+    width: 650px;
+    border: 5px solid white;
+    padding: 5px;
+}
+
+
+
+
+

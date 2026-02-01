@@ -1,0 +1,61 @@
+body{
+    background-color: lab(86.55% 12.6 -4.79);
+    font-family: cursive;
+}
+
+.message{
+    
+    background-color: rgb(238, 243, 246);
+    padding: 30px 40px;
+    border-radius: 25px;
+    width: 600px;
+    margin: auto;
+    text-align: center;
+
+
+}
+
+
+
+
+h1{
+    color: rgb(21, 3, 38);
+    text-align: center;
+    font-size: 40px;
+    margin: 0 5px 0 0;
+}
+
+h4{
+    color: rgb(21, 3, 38);
+    text-align: center;
+    font-size: 28px;
+    margin: 8px 0;
+}
+p{
+    color: rgb(21, 3, 38);
+    text-align: center;
+    font-size: 25px;
+}
+.heart{
+    font-size: 30px;
+}
+
+.center-text{
+    margin-top: 120px;
+    text-align: center;
+}
+
+.next-btn{
+    margin-top: auto;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: black;
+    border-radius: 20px;
+    background: hotpink;
+    color: antiquewhite;
+    cursor: pointer;
+
+}
+.next-btn:hover{
+    background: deeppink;
+}
